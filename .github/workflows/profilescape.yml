@@ -1,6 +1,11 @@
 name: Profilescape
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profilescape.yml"
   schedule:
     - cron: "19 3 * * *" # Daily at 03:19 UTC
   workflow_dispatch:
