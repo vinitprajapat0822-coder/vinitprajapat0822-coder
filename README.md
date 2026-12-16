@@ -1,34 +1,59 @@
 <!--
-  Your profile README. Everything outside the profilescape markers is yours to edit.
-  Everything between the markers is rewritten by .github/workflows/profilescape.yml.
+  Profile README for @vinitprajapat0822-coder.
+  Profilescape rewrites only the content between its markers.
 -->
 
-### Hi, I'm Your Name
+<div align="center">
 
-Software engineer who likes building things people enjoy using. Replace this paragraph with a sentence or two about what you do and what you care about.
+# Vinit
 
-- Currently working on **a project you are proud of**
-- Learning **something new**
-- Ask me about **topics you love talking about**
-- Reach me at **your website, email or social handle**
+**Student Developer · Interactive STEM · Web Experiences**
+
+Building interactive learning tools and practical web applications, with a focus on useful functionality and thoughtful interfaces.
+
+<p>
+  <a href="https://github.com/vinitprajapat0822-coder/vinit-simulations">
+    <img src="https://img.shields.io/badge/Explore-Vinit%20Simulation%20Hub-6659D9?style=for-the-badge&logo=github&logoColor=white" alt="Vinit Simulation Hub">
+  </a>
+  <a href="https://github.com/vinitprajapat0822-coder/hari-ram-awpl-store">
+    <img src="https://img.shields.io/badge/Explore-Hari%20Ram%20AWPL%20Store-111827?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Hari Ram AWPL Store">
+  </a>
+</p>
+
+</div>
 
 <!-- profilescape:start -->
 
-_Your Profilescape cards will appear here after the first workflow run. See **Getting started** below._
+_Profilescape cards will appear here after the first successful workflow run._
 
 <!-- profilescape:end -->
 
 ---
 
-## Getting started
+## Primary projects
 
-_Delete this section once your cards show up._
+### [Vinit Simulation Hub](https://github.com/vinitprajapat0822-coder/vinit-simulations)
 
-1. **Name the repository after your username.** GitHub shows the README of the repository named exactly like your account (for example `octocat/octocat`) on your profile. If you picked another name, rename it under **Settings → General**.
-2. **Run the workflow once.** Open the **Actions** tab, enable workflows if GitHub asks, choose **Profilescape** and click **Run workflow**. Your cards appear between the markers above in about a minute, then refresh every day.
-3. **Make it yours.** Edit the intro above, then change `theme`, `cards` and the other options in [`.github/workflows/profilescape.yml`](.github/workflows/profilescape.yml). Try every card and theme in the [playground](https://chethandvg.github.io/profilescape) first.
-4. **Optional: count private contributions.** The default workflow token only sees public activity. Create a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) for your account with **All repositories** and the read-only **Contents** and **Metadata** repository permissions, save it under **Settings → Secrets and variables → Actions** as `PROFILESCAPE_TOKEN`, and the workflow picks it up automatically.
+A Physics-first interactive STEM learning platform with browser-based simulations, Chemistry labs and JEE-focused learning tools.
 
-GitHub pauses scheduled workflows in repositories with no activity for 60 days. If your cards stop updating, re-enable the workflow from the **Actions** tab.
+[Open the live VSH experience](https://vinit-simulation.is-a.dev/)
 
-Made with [Profilescape](https://github.com/chethandvg/profilescape).
+### [Hari Ram AWPL Store](https://github.com/vinitprajapat0822-coder/hari-ram-awpl-store)
+
+A Next.js storefront prototype with an Apple-inspired Liquid Glass interface, category-based catalogue browsing and Supabase-powered customer account flows.
+
+## Technologies
+
+**Web:** JavaScript · TypeScript · React · Next.js · HTML · CSS · Tailwind CSS  
+**Interactive graphics:** Canvas · SVG · Three.js · WebGL  
+**Backend and automation:** Supabase · GitHub Actions
+
+---
+
+<div align="center">
+
+Built and improved one iteration at a time.
+
+[GitHub repositories](https://github.com/vinitprajapat0822-coder?tab=repositories) · [VSH live site](https://vinit-simulation.is-a.dev/)
+
+</div>
