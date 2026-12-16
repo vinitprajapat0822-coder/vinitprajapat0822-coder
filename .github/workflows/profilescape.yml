@@ -1,32 +1,104 @@
 name: Profilescape
 
-# Renders your profile cards and keeps README.md up to date between the
-# <!-- profilescape:start --> and <!-- profilescape:end --> markers.
-# Every option: https://github.com/chethandvg/profilescape#inputs
-
 on:
   schedule:
-    - cron: "23 4 * * *" # every day at 04:23 UTC
+    - cron: "19 3 * * *" # Daily at 03:19 UTC
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
-  group: profilescape
+  group: profilescape-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  cards:
-    # Skip the template repository itself; runs in every repository created from it.
-    if: github.repository != 'chethandvg/profilescape-template'
+  render-profile:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
-      - uses: chethandvg/profilescape@v1
+      - name: Generate and publish profile cards
+        uses: chethandvg/profilescape@6de24159e20a89dabf7b167088a02b444a5fe53f
         with:
-          cards: hero,stats,3d,languages,repos,socials
+          username: vinitprajapat0822-coder
+          cards: hero,socials,repos,3d,stats,languages,stack
           theme: aurora
+          modes: dark,light
+          animate: true
+          history: full
+          include_private: false
+          repos: vinit-simulations,hari-ram-awpl-store
           readme: README.md
-          # Optional: add a PROFILESCAPE_TOKEN secret to include private contributions.
-          token: ${{ secrets.PROFILESCAPE_TOKEN || github.token }}
+          token: ${{ github.token }}
+          github_token: ${{ github.token }}
+          config: |
+            {
+              "options": {
+                "hero": {
+                  "name": "Vinit",
+                  "role": "Student Developer",
+                  "tagline": [
+                    "Building interactive STEM tools and polished web experiences.",
+                    "Focused on Vinit Simulation Hub and a Liquid Glass storefront."
+                  ],
+                  "chips": [
+                    "JavaScript",
+                    "TypeScript",
+                    "React",
+                    "Next.js",
+                    "Supabase",
+                    "Three.js"
+                  ],
+                  "status": "Learning · Building · Improving",
+                  "codeLanguage": "typescript"
+                },
+                "repos": {
+                  "layout": "compact",
+                  "count": 2
+                },
+                "3d": {
+                  "weeks": 53,
+                  "height": 176,
+                  "scale": "sqrt",
+                  "insights": true,
+                  "peak": true
+                },
+                "stats": {
+                  "metrics": [
+                    "currentStreak",
+                    "longestStreak",
+                    "commits",
+                    "pullRequests",
+                    "reviews",
+                    "stars"
+                  ],
+                  "chart": "weekly",
+                  "title": "GitHub activity · last 12 months"
+                },
+                "languages": {
+                  "layout": "donut",
+                  "top": 8,
+                  "weighting": "commits"
+                },
+                "stack": {
+                  "icons": [
+                    "javascript",
+                    "typescript",
+                    "react",
+                    "nextdotjs",
+                    "tailwindcss",
+                    "supabase",
+                    "threejs",
+                    "githubactions"
+                  ],
+                  "style": "tiles",
+                  "perRow": 8
+                },
+                "socials": {
+                  "auto": true,
+                  "style": "pill",
+                  "handles": false
+                }
+              }
+            }
