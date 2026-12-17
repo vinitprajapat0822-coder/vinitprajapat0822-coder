@@ -61,17 +61,17 @@ Building interactive learning tools and practical web applications, with a focus
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-light.svg" alt="3D contribution landscape: 1,823 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-light.svg" alt="3D contribution landscape: 1,828 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-light.svg" alt="GitHub stats: 1,823 contributions in the last 12 months. Current streak: 12 days, Longest streak: 12 days, Commits: 1,756 past year, Pull requests: 53 past year, Reviews: 1 past year, Stars: 0 earned." width="100%" />
+  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-light.svg" alt="GitHub stats: 1,828 contributions in the last 12 months. Current streak: 13 days, Longest streak: 13 days, Commits: 1,758 past year, Pull requests: 55 past year, Reviews: 1 past year, Stars: 0 earned." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/languages-light.svg" alt="Most used languages (by commits): HTML 48.4%, JavaScript 26.2%, CSS 8.4%, Kotlin 7.9%, TypeScript 5.8%, PLpgSQL 1.8%, Python 1.5%" width="100%" />
+  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/languages-light.svg" alt="Most used languages (by commits): HTML 48.3%, JavaScript 26.3%, CSS 8.4%, Kotlin 7.9%, TypeScript 5.8%, PLpgSQL 1.8%, Python 1.5%" width="100%" />
 </picture>
 
 <picture>
