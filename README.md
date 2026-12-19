@@ -61,12 +61,12 @@ Building interactive learning tools and practical web applications, with a focus
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-light.svg" alt="3D contribution landscape: 1,830 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/3d-light.svg" alt="3D contribution landscape: 1,844 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-light.svg" alt="GitHub stats: 1,830 contributions in the last 12 months. Current streak: 14 days, Longest streak: 14 days, Commits: 1,758 past year, Pull requests: 57 past year, Reviews: 1 past year, Stars: 0 earned." width="100%" />
+  <img src="https://raw.githubusercontent.com/vinitprajapat0822-coder/vinitprajapat0822-coder/profilescape-output/stats-light.svg" alt="GitHub stats: 1,844 contributions in the last 12 months. Current streak: 15 days, Longest streak: 15 days, Commits: 1,758 past year, Pull requests: 71 past year, Reviews: 1 past year, Stars: 0 earned." width="100%" />
 </picture>
 
 <picture>
